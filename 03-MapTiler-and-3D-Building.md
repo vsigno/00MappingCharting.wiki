@@ -70,7 +70,7 @@ map.addLayer(
 ```
 
 
-![Maptiler and 3D buildings](assets/img/maplibre_04b.jpg)
+![Maptiler and 3D buildings](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_04b.jpg)
 
 Custom models can be added also using the `GeoJsonLayer`. Add [RussellSquare.geojson](https://github.com/vsigno/publicResources/raw/main/RussellSquare.geojson) to the `resources` folder of the website. Create a new _MapboxOverlay_ of type `GeoJsonLayer` and point the `getElevation` function to the value of the elevation of the _GeoJSON_ file (in this case _properties.\_mean_)
 
