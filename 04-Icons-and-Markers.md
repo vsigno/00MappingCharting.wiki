@@ -29,7 +29,7 @@ new IconLayer({
     ] 
 ```
 
-![Icon bats Layers](assets/img/maplibre_05.jpg)
+![Icon bats Layers](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_05.jpg)
 
 If we open the sample dataset in `VSCode` we will notice that it has further properties that can be display using a the `Popup` module. In the `IconLayer` add the `onHover` and `onClick` functions after the `iconMapping` property
 
@@ -60,7 +60,7 @@ onClick: (info) => {
   }
 ```
 
-![Icon bats Layers](assets/img/maplibre_06.jpg)
+![Icon bats Layers](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_06.jpg)
 
 DeckGL can support and visualise thousand of icons at ease. This next `IconLayer` uses the online resource of the [Flood Monitoring Stations](https://environment.data.gov.uk/flood-monitoring/id/stations) containing over 5000 items
 
