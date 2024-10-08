@@ -142,4 +142,4 @@ The last step is to set the options on the charts
   }
 ```
 
-![Bike docks location](assets/img/ws00-08.jpg)
+![Bike docks location](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-08.jpg)
