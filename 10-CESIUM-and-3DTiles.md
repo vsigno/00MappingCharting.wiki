@@ -87,4 +87,4 @@ const iconBats = new IconLayer({
 > [!NOTE]
 > the `TerrainExtension()` add a new property [terrainDrawMode](https://deck.gl/docs/api-reference/extensions/terrain-extension#terraindrawmode) to the layer that can take value `drape` or `offset` (this is the default). The use of drape is useful for 2D layers to be overlay as texture on the terrain model, or 3DTiles
 
-![Mapbox 3D building and terrain](assets/img/ws00-09.jpg)
+![Mapbox 3D building and terrain](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-09.jpg)
