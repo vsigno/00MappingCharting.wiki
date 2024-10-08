@@ -62,7 +62,7 @@ map.addControl(deckOverlay);
 map.setLayerZoomRange('icon-tree', 15, 20); //visualise the layer between zoom 15 and 20
 ```
 
-![models tree Camden](assets/img/maplibre_07.jpg)
+![models tree Camden](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_07.jpg)
 
 ### Filtering
 
@@ -152,7 +152,7 @@ function loadJsonAndPopulateDropdown() {
 
 ```
 
-![Dropdown menu](assets/img/maplibre_08.jpg)
+![Dropdown menu](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_08.jpg)
 
 To trigger the filtering operation we need to add, the to `CamdenTrees IconLayer`, the following properties before the `onHover` function
 
