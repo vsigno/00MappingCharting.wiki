@@ -49,7 +49,7 @@ await map.once('load');
 
 ```
 
-![Starting point Real time](assets/img/ws00-04.jpg)
+![Starting point Real time](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-04.jpg)
 
 [CityBikes](https://www.citybik.es/#about) is a free service that collect bike sharing real time data of more than 400 cities every 5 minutes.
 The data is accessible using the [CityBikes API](http://api.citybik.es/v2/).
@@ -138,7 +138,7 @@ in the _bilbaoBikes_ layer change the `getFillColor` to
 getFillColor: (d) =>colorScaleFunction((d.free_bikes/(d.free_bikes+d.empty_slots))),
 ```
 
-![Bike docks location](assets/img/ws00-05.jpg)
+![Bike docks location](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-05.jpg)
 
 To visualise the actual numbers of bikes, we can use the `PopUp` function of `Maplibre`. In this example the popup is styled using a [CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/).
 
@@ -229,7 +229,7 @@ const londonBikes= new ScatterplotLayer({
 
 When the user is click on one of the bike docks a pop-up is opening with the icon of a bike, the name of the station and the number of free bikes and empty slots.
 
-![Bike docks location](assets/img/ws00-07.jpg)
+![Bike docks location](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-07.jpg)
 
 We can now access, and further customise, the bike sharing data. In order to update the values in real time, we need to add a final step. At the moment the request is called just once when the map is loaded. In order to update the entire `JSON` on a predefined interval we need to add a [setInterval](https://www.w3schools.com/jsref/met_win_setinterval.asp) function at the end of the `main.js`. The syntax is similar to the `setTimeout` function, but instead of being executed once, the function is repeated every 20min (in this case)
 
