@@ -72,7 +72,7 @@ const map = new Map({
 })
 ```
 
-![maplibre with carto positron basemap](assets/img/maplibre_00b.jpg)
+![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_00b.jpg)
 
 Let's add some data. `DeckGL` uses a `Layer Approach` to visualise data. The layers are passed in form of [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) to the _parameters_ of the `DeckGL` object:
 
@@ -121,7 +121,7 @@ const deckOverlay = new MapboxOverlay({
 map.addControl(deckOverlay);
 ```
 
-![maplibre with carto positron basemap](assets/img/maplibre_01.jpg)
+![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_01.jpg)
 
 In this case the layer is going to be added on top of all the `basemap` features (e.g. labels and lines). If we want to place the layer behind the labels, or behind the roads, we can use the parameter `beforeID`, and to find the ID of the feature we can use the following function
 
@@ -159,7 +159,7 @@ map.addControl(deckOverlay);
 
 Now the circle is rendered behind the labels
 
-![maplibre with carto positron basemap](assets/img/maplibre_02.jpg)
+![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_02.jpg)
 
 Another common way to load data into our visualisation is to use [GeoJson](https://geojson.org/) datasets and the `GeoJsonLayer`, as it is part of the _Core layers_ we can added it to the `ScatterplotLayer import`.
 
@@ -220,7 +220,7 @@ deckOverlay.setProps({
 })
 ```
 
-![maplibre with carto positron basemap](assets/img/maplibre_03b.jpg)
+![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_03b.jpg)
 
 The result is a base map of the world overlayed to the `MapLibre basemap` and a series of circle showing the population of the capital cities. Using `Deck.GL` it is possible _transform_ the data on-the-fly using the `dataTransform`. In this example using [arrows functions](https://www.w3schools.com/Js/js_arrow_function.asp)
 
@@ -347,7 +347,7 @@ It is possible to customise the appearance of the popup by adding to the `style.
 >  [!NOTE] 
 > any change to the `style.css` will be automatically update on the the live server, without needs to reload the page.
 
-![Adding the popup](assets/img/maplibre_04.jpg)
+![Adding the popup](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_04.jpg)
 
 
 > [!NOTE] 
