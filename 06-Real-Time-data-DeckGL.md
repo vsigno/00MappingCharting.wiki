@@ -132,7 +132,7 @@ const colorScaleFunction = d3.scaleThreshold()
 ]);
 ```
 
-in the _bilbaoBikes_ layer change the `getFillColor` to
+in the _londonBikes_ layer change the `getFillColor` to
 
 ```js
 getFillColor: (d) =>colorScaleFunction((d.free_bikes/(d.free_bikes+d.empty_slots))),
