@@ -1,8 +1,9 @@
 [DeckGL](https://deck.gl) is a _WebGL-powered framework for visual exploratory data analysis of large datasets_. Based on [Luma.GL](https://luma.gl/), `DeckGL` provides high-performance visualisations of large datasets using GPU computation and a [Layer Approach](https://deck.gl/docs/api-reference/layers).
 
-In this first section, `GeoJsonLayer`, `ScatterplotLayer` and `TextLayer` will be used. Execute the command `npm run dev` in the terminal to start the local server.
+In this first section, `GeoJsonLayer`, `ScatterplotLayer` and `TextLayer` will be used. 
+Run the command `npm run dev` in the terminal to start the local server.
 
-To get started with `DeckGL`, select the `index.html` file. Add an element `div` with `id="map"` as child of another element `div` with `id="container"` inside the existing `div` with `id="app"`. 
+To get started with `DeckGL`, select the `index.html` file. Add an element `div` with `id="map"` as a child of another element `div` with `id="container"` inside the existing `div` with `id="app"`. 
 
 ```HTML
 <!doctype html>
@@ -46,14 +47,14 @@ width: 100%;
 }
 ```
 
-The next step is to add the JavaScript code to initialize a _basemap_, in this case provided by [CARTO](https://carto.com/basemaps) and served by [MapLibre](https://maplibre.org/).
+The next step is to add the JavaScript code to initialize a _basemap_, in this case, provided by [CARTO](https://carto.com/basemaps) and served by [MapLibre](https://maplibre.org/).
 
 >[!NOTE]
->There are various [basemaps](https://deck.gl/docs/api-reference/carto/basemap) that `CARTO` provides with different style. These can be easily be access using the `BASEMAP` module of the `@deck.gl/carto` package (e.g. `VOYAGER`, `POSITRON`, `DARK_MATTER`). `CARTO Basemaps` can be used for free for non-commercial application. In addition to these, it is possible to use other map providers such as [MapBox](https://www.mapbox.com/) and [Google Maps](https://developers.google.com/maps/documentation/javascript/webgl).
+>There are various [basemaps](https://deck.gl/docs/api-reference/carto/basemap) that `CARTO` provides with different style. These can be easily be accessed using the `BASEMAP` module of the `@deck.gl/carto` package (e.g. `VOYAGER`, `POSITRON`, `DARK_MATTER`). `CARTO Basemaps` can be used for free for non-commercial applications. In addition to these, it is possible to use other map providers such as [MapBox](https://www.mapbox.com/) and [Google Maps](https://developers.google.com/maps/documentation/javascript/webgl).
 
 Among the parameters that are used to visualise the _basemap_ we have the _style_, the _center_ of the map, as an array of _longitude_ and _latitude_ and the _zoom_ of the map itself.
 
-We are going to use the file `main.js` that has been created by `Vitejs`. Delete all the content except the first line `import './style.css'` and save the file. You'll notice that the page in the browser, if the live server is running, will be completely blank. This is because Vitejs provides a function of hot reload that shows immediately the content of the code we are writing.
+We are going to use the file `main.js` that has been created by `Vitejs`. Delete all the content and save the file. You'll notice that the page in the browser if the live server is running, will be completely blank. This is because Vitejs provides a function of hot reload that shows immediately the content of the code we are writing.
 
 
 ```js
@@ -123,7 +124,7 @@ map.addControl(deckOverlay);
 
 ![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_01.jpg)
 
-In this case the layer is going to be added on top of all the `basemap` features (e.g. labels and lines). If we want to place the layer behind the labels, or behind the roads, we can use the parameter `beforeID`, and to find the ID of the feature we can use the following function
+In this case, the layer is going to be added on top of all the `basemap` features (e.g. labels and lines). If we want to place the layer behind the labels, or behind the roads, we can use the parameter `beforeID`, and to find the ID of the feature we can use the following function
 
 ```js
 const layers = map.getStyle().layers;
@@ -161,7 +162,7 @@ Now the circle is rendered behind the labels
 
 ![maplibre with carto positron basemap](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_02.jpg)
 
-Another common way to load data into our visualisation is to use [GeoJson](https://geojson.org/) datasets and the `GeoJsonLayer`, as it is part of the _Core layers_ we can added it to the `ScatterplotLayer import`.
+Another common way to load data into our visualisation is to use [GeoJson](https://geojson.org/) datasets and the `GeoJsonLayer`, as it is part of the _Core layers_ we can add it to the `ScatterplotLayer import`.
 
 ```js
 import { ScatterplotLayer,GeoJsonLayer } from '@deck.gl/layers';
@@ -345,7 +346,7 @@ It is possible to customise the appearance of the popup by adding to the `style.
 ```
 
 >  [!NOTE] 
-> any change to the `style.css` will be automatically update on the the live server, without needs to reload the page.
+> Any change to the `style.css` will be automatically updated on the live server, without need to reload the page.
 
 ![Adding the popup](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_04.jpg)
 
