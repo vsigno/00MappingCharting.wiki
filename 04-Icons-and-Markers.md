@@ -1,4 +1,4 @@
-Another common feature on web maps are markers used to highlight specific locations or POI. In DeckGL, these can be easily added using the `IconLayer`.
+Another common feature on web maps is markers used to highlight specific locations or POI (Points of Interest). In DeckGL, these can be easily added using the `IconLayer`.
 
 ```js
 import { IconLayer } from '@deck.gl/layers'; 
@@ -31,7 +31,9 @@ new IconLayer({
 
 ![Icon bats Layers](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_05.jpg)
 
-If we open the sample dataset in `VSCode` we will notice that it has further properties that can be display using a the `Popup` module. In the `IconLayer` add the `onHover` and `onClick` functions after the `iconMapping` property
+If we open the sample dataset in `VSCode` we will notice that it has further properties that can be displayed using the `Popup` module. 
+
+In the `IconLayer` add the `onHover` and `onClick` functions after the `iconMapping` property
 
 ```js
 iconMapping: {marker: {x: 0, y: 0, width: 94, height: 128, anchorY: 128, mask:false}},
@@ -62,7 +64,7 @@ onClick: (info) => {
 
 ![Icon bats Layers](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/maplibre_06.jpg)
 
-DeckGL can support and visualise thousand of icons at ease. This next `IconLayer` uses the online resource of the [Flood Monitoring Stations](https://environment.data.gov.uk/flood-monitoring/id/stations) containing over 5000 items
+DeckGL can support and visualise thousands of icons with ease. This next `IconLayer` uses the online resource of the [Flood Monitoring Stations](https://environment.data.gov.uk/flood-monitoring/id/stations) containing over 5000 items
 
 
 ```js
@@ -122,7 +124,8 @@ In this case the popup is trigged also by the `onHover` function. To make this w
 
 const popup = new Popup({closeOnClick: false, closeOnMove:true})
 
-
 const deckOverlay = new MapboxOverlay({
   [....]
 ```
+
+![Sensor Layer](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/iconlayer.jpg)
