@@ -28,7 +28,7 @@ const map = new Map({
 >[!NOTE]
 > Additional basemaps can be found on the online [MapTiler cloud](https://cloud.maptiler.com/maps/) 
 
-We can now add the source tile that contains the buildings height from OpenStreetMap
+We can now add the source tile that contains the building heights from OpenStreetMap
 
 ```js
 map.addSource('openmaptiles', {
