@@ -2,7 +2,7 @@ When working with large datasets, it is useful to provide a filtering option to 
 
 We are going to visualize the trees in the borough of Camden using an `IconLayer` and then perform data filtering based on specific criteria.
 
-As first step, we need to add the dataset at the top of the `main.js` file
+As the first step, we need to add the dataset at the top of the `main.js` file
 
 ```js
 const CamdenTrees= 'https://opendata.camden.gov.uk/resource/csqp-kdss.geojson?$limit=50000' //limit attribute is needed to get all the data more info on https://dev.socrata.com/docs/queries/limit.html
@@ -157,12 +157,12 @@ function loadJsonAndPopulateDropdown() {
 To trigger the filtering operation we need to add, the to `CamdenTrees IconLayer`, the following properties before the `onHover` function
 
 ```js
-getFilterCategory:d=> d.properties.physiological_condition , //the catergory we want to filter
+getFilterCategory:d=> d.properties.physiological_condition , //the category we want to filter
 filterCategories:addArray, //the category to display
   updateTriggers:{
       filterCategories:addArray
     },
-extensions: [new DataFilterExtension({ categorySize: addArray[0]==='all'? 0:1})],//if the option select is *all*, remove the filtering [0] and show the full dataset, otherwise show the value of the dropdown menu [1]
+extensions: [new DataFilterExtension({ categorySize: addArray[0]==='all'? 0:1})],//if the option selected is *all*, remove the filtering [0] and show the full dataset, otherwise show the value of the dropdown menu [1]
 ```
 
 > [!NOTE]
@@ -211,7 +211,7 @@ function updateFilter(selectedFamilyValue) {
   extensions: [new DataFilterExtension({ categorySize: addArray[0]==='all'? 0:1})],
   })
 
-//If the layer has the same name of the one we need to update, use to new one, otherwise keep the old one
+//If the layer has the same name as the one we need to update, use to new one, otherwise keep the old one
 const newlayers= deckOverlay._deck.props.layers.map(layer => layer.id === 'camdentreesicons' ? CamdenTreesLayer : layer);
 
  deckOverlay.setProps({ //update the layers
@@ -220,6 +220,6 @@ const newlayers= deckOverlay._deck.props.layers.map(layer => layer.id === 'camde
 }
 ```
 
-The function itself is short; however, `DeckGL` requires the layers to be fully re-rendered for performance reasons as it follows the [Reactive Programming Paradigm](https://deck.gl/docs/developer-guide/using-layers#should-i-be-creating-new-layers-on-every-render). Therefore, by updating the layers using the `SetProps` function, we need to keep track of the existing layers and update only the ones that need updating. This approach has some exceptions, like in the case where only the data is changing or when using Accessors (e.g. the parameters of the visual apperance of the layer such as radius of a circle, colour of a line etc. they generally start with `get...`).
+The function itself is short; however, `DeckGL` requires the layers to be fully re-rendered for performance reasons as it follows the [Reactive Programming Paradigm](https://deck.gl/docs/developer-guide/using-layers#should-i-be-creating-new-layers-on-every-render). Therefore, by updating the layers using the `SetProps` function, we need to keep track of the existing layers and update only the ones that need updating. This approach has some exceptions, like in the case where only the data is changing or when using Accessors (e.g. the parameters of the visual appearance of the layer such as radius of a circle, colour of a line etc. generally start with `get...`).
 
 The `updateFilter(selectedFamilyValue)` passes the value of the dropdown menu to the `addArray`, which defines the category that is filtered and thus displayed on the map. A copy of the same layer, `camdentreesicons`, is added and finally, using the [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) function, we are going to find the layer that we want to change using its `ID`; if the `ID` matches, the layer is updated, otherwise, it is not going to change. This is necessary because otherwise, only the new layer will be displayed.
