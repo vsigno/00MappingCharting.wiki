@@ -2,12 +2,12 @@ There are several approaches to developing and deploying web-mapping visualizati
 In this workshop, we are not going to use any of the above frameworks, but we will explore the use of [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) that allow us import only the code (the module) we need, rather than entire libraries, helping in keeping a cleaner, more maintainable, and faster code.
 We will be using [ViteJS](https://vitejs.dev/), a frontend build tool for web projects. ViteJS is designed to offer an instant server start and features on-demand file serving over native [ES modules](https://hacks1.wpenginepowered.com/2018/03/es-modules-a-cartoon-deep-dive/) eliminating the need for bundling during development. For production, it bundles code with [Rollup](https://rollupjs.org/), ensuring highly optimized static assets.
 
-Let’s begin by creating a new folder on our system and opening it in `VSCode`. 
+Let’s begin by creating a new folder on our system and opening it in `VSCode`: 
 * from the top menu, select `Terminal -> New Terminal` 
 * type `npm create vite@latest`
 
-Positive
-: If [npm](https://docs.npmjs.com/about-npm) prompted to install `vite@latest` package , do proceed with the installation.
+> [!NOTE]
+> If [npm](https://docs.npmjs.com/about-npm) prompted to install `vite@latest` package, do proceed with the installation.
 
 * Provide a name for the project, `ViteJS` will create a folder with the same name;
 * Select the framework `Vanilla`;
