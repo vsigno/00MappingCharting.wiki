@@ -202,4 +202,4 @@ To apply the various options to the chart we use the function `setOption`. The r
 >[!NOTE]
 > a CodePen of this example is available [HERE](https://codepen.io/vsigno/pen/gOLgOEK)
 
-![First Echarts](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/ws00-09.jpg)
+![First Echarts](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/deckgl_echart_00.gif)
