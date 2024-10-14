@@ -72,7 +72,7 @@ new IconLayer({
       id:'floodMonitoring',
       pickable:true,
       data:'https://environment.data.gov.uk/flood-monitoring/id/stations',
-      dataTransform:d=>{console.log(d.items); return d.items,
+      dataTransform:d=>{console.log(d.items); return d.items},
       //to return a certain id use d.items.filter(f=>f.label == 'Rainfall station')},
       getPosition:d=>[d.long, d.lat],
       getIcon: d => 'marker', //need to match the key in `iconMapping`
