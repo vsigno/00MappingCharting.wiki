@@ -18,7 +18,7 @@ To get started with `DeckGL`, select the `index.html` file. Add an element `div`
     <div id="container">
       <div id="map"></div>
     </div>
-    <script type="module" src="/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
 </body>
 </html>
 ```
