@@ -14,7 +14,7 @@ The index file will contain the same `container` and `map` elements, and the sim
     <div id="container">
       <div id="map"></div>
     </div>
-    <script type="module" src="./main.js"></script>
+    <script type="module" src="./src/main.js"></script>
 </body>
 ```
 
