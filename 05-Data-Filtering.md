@@ -190,7 +190,7 @@ function updateFilter(selectedFamilyValue) {
 
   const CamdenTreesLayer= new IconLayer({
   id:'camdentreesicons',
-  data:ATHENS_NATIONAL_PARK,
+  data:CamdenTrees,
   iconAtlas: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Icon_Tree_256x256.png',
   iconMapping: {marker: {x: 0, y: 0, width: 256, height: 256, anchorY: 256, mask: false}},
   billboard: true,
